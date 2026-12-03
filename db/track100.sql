@@ -15,8 +15,7 @@ surface varchar(20)
 
 create table jockeys(
 id serial PRIMARY key,
-name varchar(100),
-year_of_birth int
+name varchar(100)
 );
 
 create table rides_of_jockeys(
@@ -135,9 +134,4 @@ insert into horses(horse_name, year_of_birth,name_of_owner,earnings) values
 (' Native Diver ',1959,'Louis K. Shapiro',10877528),
 (' Zenyatta ',2004,'Ann Moss',11436398),
 (' Gallant Bloom ',1966,'King Ranch',5003039);
-
-
-
-
-
 
