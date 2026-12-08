@@ -34,3 +34,47 @@ body {
   margin: 0 auto;
   padding: 1.5rem;
 }
+
+
+.horse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.horse-card {
+  display: block;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s;
+}
+
+.horse-card:hover {
+  transform: translateY(-3px);
+}
+
+.horse-card .rank {
+  color: #b8902f;
+  font-weight: 700;
+}
+
+.horse-card h3 {
+  margin: 0.3rem 0;
+}
+
+.horse-card p {
+  margin: 0.2rem 0;
+}
+
+.horse-card .earnings {
+  font-weight: 600;
+}
+
+.horse-card .surfaces {
+  color: #555;
+  font-size: 0.9rem;
+}
