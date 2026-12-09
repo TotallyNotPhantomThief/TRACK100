@@ -100,3 +100,60 @@ body {
   font-size: 1rem;
   background: #fff;
 }
+
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #1f3d2b;
+}
+
+.profile-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.profileHeader img,
+.image-placeholder {
+  width: 280px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.imagePlaceHolder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2ddcf;
+  color: #777;
+}
+
+.horse-profile .rank {
+  color: #b8902f;
+  font-weight: 700;
+}
+
+.horse-profile h1 {
+  margin: 0.2rem 0 0.6rem;
+}
+
+.horse-profile .earnings {
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chip {
+  background: #1f3d2b;
+  color: #fff;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}

@@ -6,6 +6,7 @@ import Jockeys from './pages/Jocekys';
 import Surfaces from './pages/Surfaces';
 import Rules from './pages/Rules';
 import NotFound from './pages/NotFound';
+import HorseProfile from './pages/HorseProfile';
 export default function App(){
   return(
     <>
@@ -14,6 +15,7 @@ export default function App(){
       <Routes>
      <Route path="/" element= {<Home/>}/>
      <Route path="/horses" element= {<Horses/>}/>
+     <Route path="/horses/:id" element={<HorseProfile/>}/>
      <Route path="/jockeys" element= {<Jockeys/>}/>
      <Route path="/surfaces" element= {<Surfaces/>}/>
      <Route path="/rules" element= {<Rules/>}/>
