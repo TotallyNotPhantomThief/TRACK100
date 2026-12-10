@@ -5,7 +5,7 @@ import Home from './pages/Home';
 import Jockeys from './pages/Jockeys';
 import JockeyProfile from './pages/JockeyProfile';
 import Surfaces from './pages/Surfaces';
-import SurfaceProfile from '.pages/SurfaceProfile'
+import SurfaceProfile from './pages/SurfaceProfile';
 import Rules from './pages/Rules';
 import NotFound from './pages/NotFound';
 import HorseProfile from './pages/HorseProfile';

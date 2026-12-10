@@ -1,6 +1,4 @@
-export default function Jockeys() {
-  return <h1>Jockeys</h1>
-}import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getJockeys } from '../api/client';
 import SearchBar from '../components/SearchBar';
@@ -13,31 +11,31 @@ export default function Jockeys() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    let ignore = false;
-    setLoading(true);
-    setError(null);
+    let ignore = false
+    setLoading(true)
+    setError(null)
 
     getJockeys(search)
       .then((data) => {
-        if (!ignore) setJockeys(data);
+        if (!ignore) setJockeys(data)
       })
       .catch((err) => {
-        if (!ignore) setError(err.message);
+        if (!ignore) setError(err.message)
       })
       .finally(() => {
-        if (!ignore) setLoading(false);
-      });
+        if (!ignore) setLoading(false)
+      })
 
     return () => {
-      ignore = true;
-    };
-  }, [search]);
+      ignore = true
+    }
+  }, [search])
 
   function handleSearch(val) {
-    const next = new URLSearchParams(searchParams);
-    if (val) next.set('search', val);
-    else next.delete('search');
-    setSearchParams(next, { replace: true });
+    const next = new URLSearchParams(searchParams)
+    if (val) next.set('search', val)
+    else next.delete('search')
+    setSearchParams(next, { replace: true })
   }
 
   return (
