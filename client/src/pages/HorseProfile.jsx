@@ -81,6 +81,22 @@ return(
     <p>{horse.history}</p>
     </>
 )}
+<section className="family-tree-section" style={{ marginTop: '2rem' }}>
+  <h2>Family Tree</h2>
+  <img
+    src={`/family-trees/${horse.id}.svg`}
+    alt={`${horse.horse_name} family tree`}
+    style={{
+      width: '100%',
+      maxWidth: '760px',
+      height: 'auto',
+      borderRadius: '12px',
+      display: 'block',
+    }}
+  />
+</section>
+
+
 </article>
 )
 

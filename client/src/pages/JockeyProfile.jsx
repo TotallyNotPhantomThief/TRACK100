@@ -37,7 +37,7 @@ return(
 <Link to="/jockeys" className="back-link">Back to Jockeys</Link>
 <h1>{jockey.name}</h1>
 {jockey.year_of_birth && <p>Born: {jockey.year_of_birth}</p>}
-<p>{jockey.biogrhapy || 'Bioghrapy will be added soon.'}</p>
+<p>{jockey.biography || 'Biography will be added soon.'}</p>
 <h2>Associated Top 100 Horses</h2>
 {!jockey.horses|| jockey.horses.length === 0 ?(
     <p>No horse record linked yet</p>
