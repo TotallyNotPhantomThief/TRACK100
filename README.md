@@ -20,7 +20,7 @@
  3. Configure
   * Inside server folder copy from .env.example into .env file and use personal password and such in format of
   PORT=3001
-  DATABASE_URL=postgres://<user>:<password>@<host>:5432/<dbname>
+  DATABASE_URL=postgres://user:password@host:5432/dbname
  4. Starting the backend
   * In the server/ directory: start npm install and npm run dev
   * The backend runs at  http://localhost:3001
