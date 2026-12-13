@@ -4,7 +4,7 @@ const router = Router();
 router.get('/', async (req, res) => {
     const search = typeof req.query.search === 'string' ? req.query.search.trim() : '';
     const {rows} = await pool.query(`
-        select j.id, j.name, j.year_of_birth, j.biography, (select count(*):: int from rides_of_jockeys r where r.jockey_id = j.id) as horse_count from jockeys j
+        select j.id, j.name, j.biography, (select count(*):: int from rides_of_jockeys r where r.jockey_id = j.id) as horse_count from jockeys j
         where ($1::text is null or j.name ilike $1) order by j.name`, [search ? `%${search}%` : null]);
     res.json(rows);
 });
