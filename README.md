@@ -34,4 +34,8 @@
   * After that open http://localhost:5173 in your local browser
 
 
+# Scripts
+ * Since ı used scripts to create family trees and add horse pics
+ they dont need to run seperatley. I left them for inspection
+
 

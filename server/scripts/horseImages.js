@@ -10,8 +10,8 @@ const publicPrefix = '/images/horses/horse pics';
 function normalizeName(str) {
   return String(str ?? '')
     .toLowerCase()
-    .replace(/\.[^/.]+$/, '') // dosya uzantısını kaldır
-    .replace(/[^a-z0-9]/g, ''); // harf ve rakam dışındakileri sadeleştir
+    .replace(/\.[^/.]+$/, '') 
+    .replace(/[^a-z0-9]/g, ''); 
 }
 
 async function run() {
@@ -19,7 +19,6 @@ async function run() {
     /\.(png|jpe?g|webp|gif|avif)$/i.test(f)
   );
 
-  // Normalize edilmiş ada göre dosya haritası
   const fileMap = new Map();
   for (const file of files) {
     const key = normalizeName(file);
