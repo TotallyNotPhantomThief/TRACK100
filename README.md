@@ -13,7 +13,9 @@
   ```
   CREATE DATABASE track100;
   ```
-  *Run the sql files inside a db/ folder in order (1 to 3) using pgAdmin or psql
+  *Run the sql files inside a db/ folder in order (1 to 3) using  pgAdmin or psql
+ 
+ 
  3. Configure
   * Inside server folder copy from .env.example into .env file and use personal password and such in format of
   PORT=3001
