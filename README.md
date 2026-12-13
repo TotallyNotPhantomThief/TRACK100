@@ -1,8 +1,8 @@
-#Requirements
+# Requirements
  - Node.js (v18+)
  - PostgreSQL (v14+)
 
-#How to run locally
+# How to run locally
  1.Clone the repository
  ```
  git clone <repository url>
