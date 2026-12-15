@@ -1,9 +1,14 @@
-import 'dotenv/config';
-import pg from 'pg';
-//set bigint to be as normal integer
-pg.types.setTypeParser(20, (value) => parseInt(value, 10)); 
-const pool = new pg.Pool({
-    connectionString: process.env.DATABASE_URL,
-});
-export default pool;
+import dotenv from 'dotenv';
+import { Pool } from 'pg';
 
+dotenv.config();
+
+const pool = new Pool({
+  host: process.env.DB_HOST ,
+  port: Number(process.env.DB_PORT) || 5432,
+  database: process.env.DB_NAME || 'Track100',
+  user: process.env.DB_USER ,
+  password: process.env.DB_PASSWORD,
+});
+
+export default pool;
