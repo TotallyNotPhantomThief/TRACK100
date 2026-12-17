@@ -34,7 +34,7 @@ if(!surface) return null
 return (
     <article className='horse-profile'>
         <Link to ="/surfaces" className="back-link">Back to Surfaces</Link>
-        <h1>{surface.surface}Track</h1>
+        <h1>{surface.surface} Track</h1>
         <p>{surface.description || 'Desctiprion will be added soon.'}</p>
         <h2>Horses on {surface.surface}({surface.horses?.length || 0})</h2>
         {!surface.horses || surface.horses.length===0 ? (

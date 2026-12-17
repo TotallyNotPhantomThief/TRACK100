@@ -5,14 +5,32 @@ export default function Home() {
   const [query, setQuery] = useState('')
   const navigate = useNavigate()
 
-  function handleSubmit(e) {
+   async function handleSubmit(e) {
     e.preventDefault()
     const trimmed = query.trim()
-    if (trimmed) {
-      navigate(`/horses?search=${encodeURIComponent(trimmed)}`);
-    } else {
-      navigate('/horses')
+    if (!trimmed) {
+      navigate(`/horses`);
+      return
+    } 
+    const q = trimmed.toLocaleLowerCase()
+    const encoded = encodeURIComponent(trimmed)
+    const surfaces = ['turf', 'dirt', 'synthetic']
+    if(surfaces.some((s)=> s.includes(q))){
+      navigate(`/surfaces?search=${encoded}`)
+      return
     }
+    try{
+      const res = await fetch('/api/jockeys')
+      const jockeys = await res.json()
+      if(jockeys.some((j)=> j.name.toLowerCase().includes(q))){
+        navigate(`/jockeys?search=${encoded}`)
+        return
+      }
+    } catch(err){
+      console.error(err)
+    }
+  
+     navigate(`/horses?search=${encoded}`)
   }
 
   return (
