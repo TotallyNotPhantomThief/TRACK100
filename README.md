@@ -20,17 +20,27 @@
  3. Configure
   * Inside server folder copy from .env.example into .env file and use personal password and such in format of
   PORT=3001
+
   DB_HOST=
+  
   DB_PORT=5432
+  
   DB_NAME=track100
+  
   DB_USER=
+  
   DB_PASSWORD=
+  
  4. Starting the backend
+  ```
   * In the server/ directory: start npm install and npm run dev
   * The backend runs at  http://localhost:3001
+ 
+ ```
  5. Start the frontend
   * Open a terminal in client/ directory
-  ```
+  
+```
   cd client
   npm install
   npm run dev
