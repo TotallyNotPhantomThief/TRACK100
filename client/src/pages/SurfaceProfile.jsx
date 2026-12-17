@@ -35,7 +35,12 @@ return (
     <article className='horse-profile'>
         <Link to ="/surfaces" className="back-link">Back to Surfaces</Link>
         <h1>{surface.surface} Track</h1>
+
+        <div className="horse-detail-card">
         <p>{surface.description || 'Desctiprion will be added soon.'}</p>
+        </div>
+
+        <div className="horse-detail-card">
         <h2>Horses on {surface.surface}({surface.horses?.length || 0})</h2>
         {!surface.horses || surface.horses.length===0 ? (
          <p>No horses listed on this surface</p>
@@ -50,6 +55,8 @@ return (
 ))}
               </ul> 
             )}
+
+     </div>       
     </article>
 )
 
