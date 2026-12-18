@@ -101,7 +101,7 @@ export default function HorseProfile() {
         )}
       </section>
      {horse.video_url && (<VideoPlayer key={horse.id} video_url={horse.video_url} 
-     title="Watch" />)}
+     title="Footage :" />)}
 
       
       <section className="family-tree-section">
