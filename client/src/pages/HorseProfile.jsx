@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { getHorse } from "../api/client";
+import VideoPlayer from "../components/VideoPlayer";
 
 export default function HorseProfile() {
   const { id } = useParams();
@@ -84,7 +85,7 @@ export default function HorseProfile() {
           )}
         </div>
       </div>
-
+    
       <section className="horse-details-grid">
         <div className="horse-detail-card">
           <h2>Pedigree</h2>
@@ -99,7 +100,10 @@ export default function HorseProfile() {
           </div>
         )}
       </section>
+     {horse.video_url && (<VideoPlayer key={horse.id} video_url={horse.video_url} 
+     title="Watch" />)}
 
+      
       <section className="family-tree-section">
         <h2>Family Tree</h2>
         <img
