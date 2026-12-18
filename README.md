@@ -2,7 +2,8 @@
  - Node.js (v18+)
  - PostgreSQL (v14+)
  - Internet connection (videos are embedded from YouTube)
- 
+ -pgAdmin (v9+) (Optional but sql's can be executed there instead of terminal if you wish.)
+
 # How to run locally
  1.Clone the repository
  ```
@@ -17,7 +18,7 @@
   psql -U postgres -d track100 -v ON_ERROR_STOP=1 -f db/schema(1).sql
   psql -U postgres -d track100 -v ON_ERROR_STOP=1 -f db/seed(2).sql
   psql -U postgres -d track100 -v ON_ERROR_STOP=1 -f db/relations(3).sql
-  psql -U postgres -d track100 -v ON_ERROR_STOP=1 db/videos(4).sql
+  psql -U postgres -d track100 -v ON_ERROR_STOP=1  -f db/videos(4).sql
   ```
  3. Configure
   * Inside server folder copy from .env.example into .env file and use personal password and such in format of
